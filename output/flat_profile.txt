@@ -1,0 +1,24 @@
+Flat profile (instruction based)
+Each unit is one dynamic instruction executed in instrumented code.
+Profile scope: main executable only
+Total dynamic instructions: 874
+Total basic block executions: 142
+Trace rows written: 155
+
+  % inst        cum inst       self inst       calls       self/call   static inst    bbl exec  unique bbl  function
+   81.58             713             713           1          713.00            17         103           4  sumSquares [mytest]
+    6.29             768              55           1           55.00            17           9           4  factorial [mytest]
+    4.46             807              39           1           39.00            39           9           9  main [mytest]
+    1.49             820              13           1           13.00            15           5           5  __do_global_dtors_aux [mytest]
+    1.37             832              12           2            6.00             9           6           3  .plt.sec [mytest]
+    1.37             844              12           1           12.00            13           1           1  _start [mytest]
+    1.14             854              10           1           10.00            16           2           4  register_tm_clones [mytest]
+    0.80             861               7           1            7.00             8           2           3  _init [mytest]
+    0.57             866               5           1            5.00            11           2           4  deregister_tm_clones [mytest]
+    0.46             870               4           1            4.00             4           1           1  _fini [mytest]
+    0.23             872               2           1            2.00             3           1           1  .plt.got [mytest]
+    0.23             874               2           1            2.00             2           1           1  frame_dummy [mytest]
+    0.00             874               0           0            0.00            15           0           0  .plt [mytest]
+
+Static instruction count is the number of instructions found in the routine body.
+Dynamic instruction count is the number of executed instructions attributed through Pin basic blocks.

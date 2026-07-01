@@ -1,0 +1,14 @@
+rank,function_id,function,image,address,is_main_executable,static_instructions,unique_basic_blocks,basic_block_executions,calls,dynamic_instructions,percent_of_total,self_instructions_per_call
+1,9,sumSquares,mytest,0x61efe62dd189,1,17,4,103,1,713,81.5789,713.0000
+2,10,factorial,mytest,0x61efe62dd1be,1,17,4,9,1,55,6.2929,55.0000
+3,11,main,mytest,0x61efe62dd1f4,1,39,9,9,1,39,4.4622,39.0000
+4,7,__do_global_dtors_aux,mytest,0x61efe62dd140,1,15,5,5,1,13,1.4874,13.0000
+5,3,.plt.sec,mytest,0x61efe62dd070,1,9,3,6,2,12,1.3730,6.0000
+6,4,_start,mytest,0x61efe62dd0a0,1,13,1,1,1,12,1.3730,12.0000
+7,6,register_tm_clones,mytest,0x61efe62dd100,1,16,4,2,1,10,1.1442,10.0000
+8,0,_init,mytest,0x61efe62dd000,1,8,3,2,1,7,0.8009,7.0000
+9,5,deregister_tm_clones,mytest,0x61efe62dd0d0,1,11,4,2,1,5,0.5721,5.0000
+10,12,_fini,mytest,0x61efe62dd290,1,4,1,1,1,4,0.4577,4.0000
+11,2,.plt.got,mytest,0x61efe62dd060,1,3,1,1,1,2,0.2288,2.0000
+12,8,frame_dummy,mytest,0x61efe62dd180,1,2,1,1,1,2,0.2288,2.0000
+13,1,.plt,mytest,0x61efe62dd020,1,15,0,0,0,0,0.0000,0.0000

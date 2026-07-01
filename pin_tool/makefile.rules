@@ -1,0 +1,4 @@
+TOOL_ROOTS := perf_profiler
+APP_ROOTS :=
+TEST_ROOTS :=
+
